@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model binaries & large local caches
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Note: keep outputs/metrics.json, outputs/*.png, outputs/holdout_summary.csv tracked
+# for README visuals and Streamlit demo; ignore heavy raw exports if generated
+outputs/all_customer_predictions.csv
